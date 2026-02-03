@@ -1,0 +1,2 @@
+# 9409a2c2-36f9-4ee6-a467-c07391387e35-hero-3
+Hero section variant 3 for 9409a2c2-36f9-4ee6-a467-c07391387e35
